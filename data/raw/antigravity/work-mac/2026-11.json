@@ -217,10 +217,10 @@
         "date": "2026-11-30",
         "source": "antigravity",
         "model": "gemini-4-hydrogen",
-        "requests": 19,
-        "tokens_in": 137102,
-        "tokens_out": 11619,
-        "cache_read": 812679
+        "requests": 107,
+        "tokens_in": 546417,
+        "tokens_out": 81149,
+        "cache_read": 19012910
       },
       {
         "date": "2026-11-30",
