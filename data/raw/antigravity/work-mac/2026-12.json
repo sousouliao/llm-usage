@@ -2,6 +2,16 @@
   "source": "antigravity",
   "month": "2026-12",
   "days": {
-    "2026-12-01": []
+    "2026-12-01": [
+      {
+        "date": "2026-12-01",
+        "source": "antigravity",
+        "model": "gemini-4-neon",
+        "requests": 109,
+        "tokens_in": 550365,
+        "tokens_out": 141509,
+        "cache_read": 12546877
+      }
+    ]
   }
 }
