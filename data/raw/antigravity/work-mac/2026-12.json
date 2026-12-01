@@ -6,11 +6,20 @@
       {
         "date": "2026-12-01",
         "source": "antigravity",
+        "model": "gemini-4-hydrogen-tiered-high",
+        "requests": 9,
+        "tokens_in": 39979,
+        "tokens_out": 7275,
+        "cache_read": 179532
+      },
+      {
+        "date": "2026-12-01",
+        "source": "antigravity",
         "model": "gemini-4-neon",
-        "requests": 131,
-        "tokens_in": 625643,
-        "tokens_out": 167860,
-        "cache_read": 18786480
+        "requests": 168,
+        "tokens_in": 741321,
+        "tokens_out": 192500,
+        "cache_read": 31866938
       }
     ]
   }
