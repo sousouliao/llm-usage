@@ -15,45 +15,45 @@
         "end": "2026-12-06",
         "range_display": "Nov 30 – Dec 6",
         "basis": "tokens",
-        "requests": 864,
-        "tokens_total": 127419506,
+        "requests": 892,
+        "tokens_total": 135852856,
         "cost_cents": null,
-        "tokens_display": "127.4M",
+        "tokens_display": "135.9M",
         "cost_display": "Subscription",
-        "requests_display": "864",
+        "requests_display": "892",
         "breakdown": [
           {
             "kind": "tokens_in",
             "label": "Input",
-            "amount": 5258224,
-            "display": "5.3M",
-            "pct": 4.1267025474105985
+            "amount": 5613176,
+            "display": "5.6M",
+            "pct": 4.131805664799568
           },
           {
             "kind": "tokens_out",
             "label": "Output",
-            "amount": 878169,
-            "display": "878.2K",
-            "pct": 0.689195106438413
+            "amount": 898131,
+            "display": "898.1K",
+            "pct": 0.6611057186755057
           },
           {
             "kind": "cache_read",
             "label": "Cache read",
-            "amount": 121283113,
-            "display": "121.3M",
-            "pct": 95.184102346151
+            "amount": 129341549,
+            "display": "129.3M",
+            "pct": 95.20708861652493
           }
         ],
         "models": [
           {
             "label": "gemini-4-neon",
-            "requests": 748,
-            "tokens_total": 107552244,
+            "requests": 776,
+            "tokens_total": 115985594,
             "cost_cents": null,
-            "tokens_display": "107.6M",
+            "tokens_display": "116.0M",
             "cost_display": "Subscription",
-            "requests_display": "748",
-            "pct": 84.40799009219201
+            "requests_display": "776",
+            "pct": 85.3758966981158
           },
           {
             "label": "gemini-4-hydrogen",
@@ -63,7 +63,7 @@
             "tokens_display": "19.6M",
             "cost_display": "Subscription",
             "requests_display": "107",
-            "pct": 15.414026169588194
+            "pct": 14.457168276241466
           },
           {
             "label": "gemini-4-hydrogen-tiered-high",
@@ -73,7 +73,7 @@
             "tokens_display": "226.8K",
             "cost_display": "Subscription",
             "requests_display": "9",
-            "pct": 0.17798373821979815
+            "pct": 0.16693502564274393
           }
         ],
         "days": [
@@ -96,10 +96,10 @@
           {
             "date": "2026-12-02",
             "weekday": "Wed",
-            "requests": 162,
-            "tokens_total": 15340670,
+            "requests": 190,
+            "tokens_total": 23774020,
             "cost_cents": null,
-            "tokens_display": "15.3M"
+            "tokens_display": "23.8M"
           },
           {
             "date": "2026-12-03",
@@ -735,10 +735,10 @@
       "date": "2026-12-02",
       "source": "antigravity",
       "model": "gemini-4-neon",
-      "requests": 162,
-      "tokens_in": 1520236,
-      "tokens_out": 125095,
-      "cache_read": 13695339
+      "requests": 190,
+      "tokens_in": 1875188,
+      "tokens_out": 145057,
+      "cache_read": 21753775
     }
   ],
   "year": {
@@ -746,13 +746,13 @@
     "start": "2026-01-02",
     "end": "2026-12-02",
     "days_active": 264,
-    "requests": 79913,
-    "tokens_in": 1024129409,
-    "tokens_out": 94279870,
+    "requests": 79941,
+    "tokens_in": 1024484361,
+    "tokens_out": 94299832,
     "cache_write": 239834211,
-    "cache_read": 16387608346,
+    "cache_read": 16395666782,
     "cost_cents": 1103401.3554,
-    "tokens_total": 17745851836,
+    "tokens_total": 17754285186,
     "months": [
       {
         "month": "2026-01",
@@ -866,13 +866,13 @@
       },
       {
         "month": "2026-12",
-        "requests": 611,
-        "tokens_in": 3699460,
-        "tokens_out": 599755,
+        "requests": 639,
+        "tokens_in": 4054412,
+        "tokens_out": 619717,
         "cache_write": null,
-        "cache_read": 85926501,
+        "cache_read": 93984937,
         "cost_cents": null,
-        "tokens_total": 90225716
+        "tokens_total": 98659066
       }
     ],
     "models": [
@@ -1108,13 +1108,13 @@
       },
       {
         "model": "gemini-4-neon",
-        "requests": 1913,
-        "tokens_in": 14592395,
-        "tokens_out": 1850083,
+        "requests": 1941,
+        "tokens_in": 14947347,
+        "tokens_out": 1870045,
         "cache_write": null,
-        "cache_read": 220315335,
+        "cache_read": 228373771,
         "cost_cents": null,
-        "tokens_total": 236757813
+        "tokens_total": 245191163
       },
       {
         "model": "codex-auto-review",
