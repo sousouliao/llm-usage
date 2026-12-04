@@ -49,19 +49,19 @@
         "date": "2026-12-04",
         "source": "antigravity",
         "model": "gemini-4-hydrogen",
-        "requests": 64,
-        "tokens_in": 362354,
-        "tokens_out": 51220,
-        "cache_read": 5255921
+        "requests": 52,
+        "tokens_in": 426726,
+        "tokens_out": 43147,
+        "cache_read": 5331866
       },
       {
         "date": "2026-12-04",
         "source": "antigravity",
         "model": "gemini-4-neon",
-        "requests": 147,
-        "tokens_in": 935618,
-        "tokens_out": 133907,
-        "cache_read": 10201414
+        "requests": 270,
+        "tokens_in": 2895804,
+        "tokens_out": 257149,
+        "cache_read": 25263234
       }
     ]
   }
