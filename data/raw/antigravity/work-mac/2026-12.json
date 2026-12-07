@@ -66,6 +66,16 @@
     ],
     "2026-12-05": [],
     "2026-12-06": [],
-    "2026-12-07": []
+    "2026-12-07": [
+      {
+        "date": "2026-12-07",
+        "source": "antigravity",
+        "model": "gemini-4-neon",
+        "requests": 17,
+        "tokens_in": 72631,
+        "tokens_out": 8446,
+        "cache_read": 589635
+      }
+    ]
   }
 }
