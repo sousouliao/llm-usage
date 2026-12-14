@@ -1,10 +1,121 @@
 {
   "schema_version": 4,
   "timezone": "Asia/Shanghai",
-  "latest_date": "2026-12-07",
-  "generated_at": "2026-12-07T00:00:00+08:00",
-  "updated_display": "Updated Dec 7",
+  "latest_date": "2026-12-14",
+  "generated_at": "2026-12-14T00:00:00+08:00",
+  "updated_display": "Updated Dec 14",
   "weeks": [
+    {
+      "week": "2026-W51",
+      "start": "2026-12-14",
+      "end": "2026-12-20",
+      "view": {
+        "week": "2026-W51",
+        "start": "2026-12-14",
+        "end": "2026-12-20",
+        "range_display": "Dec 14 – Dec 20",
+        "basis": "tokens",
+        "requests": 3,
+        "tokens_total": 139,
+        "cost_cents": 0.0038,
+        "tokens_display": "139",
+        "cost_display": "$0.00",
+        "requests_display": "3",
+        "breakdown": [
+          {
+            "kind": "tokens_in",
+            "label": "Input",
+            "amount": 93,
+            "display": "93",
+            "pct": 66.90647482014388
+          },
+          {
+            "kind": "tokens_out",
+            "label": "Output",
+            "amount": 46,
+            "display": "46",
+            "pct": 33.093525179856115
+          },
+          {
+            "kind": "cache_read",
+            "label": "Cache read",
+            "amount": 0,
+            "display": "0",
+            "pct": 0.0
+          }
+        ],
+        "models": [
+          {
+            "label": "deepseek-flash",
+            "requests": 3,
+            "tokens_total": 139,
+            "cost_cents": 0.0038,
+            "tokens_display": "139",
+            "cost_display": "$0.00",
+            "requests_display": "3",
+            "pct": 100.0
+          }
+        ],
+        "days": [
+          {
+            "date": "2026-12-14",
+            "weekday": "Mon",
+            "requests": 3,
+            "tokens_total": 139,
+            "cost_cents": 0.0038,
+            "tokens_display": "139"
+          },
+          {
+            "date": "2026-12-15",
+            "weekday": "Tue",
+            "requests": 0,
+            "tokens_total": null,
+            "cost_cents": null,
+            "tokens_display": "—"
+          },
+          {
+            "date": "2026-12-16",
+            "weekday": "Wed",
+            "requests": 0,
+            "tokens_total": null,
+            "cost_cents": null,
+            "tokens_display": "—"
+          },
+          {
+            "date": "2026-12-17",
+            "weekday": "Thu",
+            "requests": 0,
+            "tokens_total": null,
+            "cost_cents": null,
+            "tokens_display": "—"
+          },
+          {
+            "date": "2026-12-18",
+            "weekday": "Fri",
+            "requests": 0,
+            "tokens_total": null,
+            "cost_cents": null,
+            "tokens_display": "—"
+          },
+          {
+            "date": "2026-12-19",
+            "weekday": "Sat",
+            "requests": 0,
+            "tokens_total": null,
+            "cost_cents": null,
+            "tokens_display": "—"
+          },
+          {
+            "date": "2026-12-20",
+            "weekday": "Sun",
+            "requests": 0,
+            "tokens_total": null,
+            "cost_cents": null,
+            "tokens_display": "—"
+          }
+        ]
+      }
+    },
     {
       "week": "2026-W50",
       "start": "2026-12-07",
@@ -377,137 +488,6 @@
           }
         ]
       }
-    },
-    {
-      "week": "2026-W47",
-      "start": "2026-11-16",
-      "end": "2026-11-22",
-      "view": {
-        "week": "2026-W47",
-        "start": "2026-11-16",
-        "end": "2026-11-22",
-        "range_display": "Nov 16 – Nov 22",
-        "basis": "tokens",
-        "requests": 1930,
-        "tokens_total": 314818850,
-        "cost_cents": null,
-        "tokens_display": "314.8M",
-        "cost_display": "Subscription",
-        "requests_display": "1,930",
-        "breakdown": [
-          {
-            "kind": "tokens_in",
-            "label": "Input",
-            "amount": 15894305,
-            "display": "15.9M",
-            "pct": 5.048714522653266
-          },
-          {
-            "kind": "tokens_out",
-            "label": "Output",
-            "amount": 1906895,
-            "display": "1.9M",
-            "pct": 0.6057118244349091
-          },
-          {
-            "kind": "cache_read",
-            "label": "Cache read",
-            "amount": 297017650,
-            "display": "297.0M",
-            "pct": 94.34557365291182
-          }
-        ],
-        "models": [
-          {
-            "label": "gemini-4-hydrogen",
-            "requests": 1737,
-            "tokens_total": 291750193,
-            "cost_cents": null,
-            "tokens_display": "291.8M",
-            "cost_display": "Subscription",
-            "requests_display": "1,737",
-            "pct": 92.67240287549491
-          },
-          {
-            "label": "gemini-4-argon-g",
-            "requests": 147,
-            "tokens_total": 18882645,
-            "cost_cents": null,
-            "tokens_display": "18.9M",
-            "cost_display": "Subscription",
-            "requests_display": "147",
-            "pct": 5.997939767583802
-          },
-          {
-            "label": "gemini-4-neon",
-            "requests": 46,
-            "tokens_total": 4186012,
-            "cost_cents": null,
-            "tokens_display": "4.2M",
-            "cost_display": "Subscription",
-            "requests_display": "46",
-            "pct": 1.3296573569212897
-          }
-        ],
-        "days": [
-          {
-            "date": "2026-11-16",
-            "weekday": "Mon",
-            "requests": 0,
-            "tokens_total": null,
-            "cost_cents": null,
-            "tokens_display": "—"
-          },
-          {
-            "date": "2026-11-17",
-            "weekday": "Tue",
-            "requests": 638,
-            "tokens_total": 125274606,
-            "cost_cents": null,
-            "tokens_display": "125.3M"
-          },
-          {
-            "date": "2026-11-18",
-            "weekday": "Wed",
-            "requests": 345,
-            "tokens_total": 43150838,
-            "cost_cents": null,
-            "tokens_display": "43.2M"
-          },
-          {
-            "date": "2026-11-19",
-            "weekday": "Thu",
-            "requests": 504,
-            "tokens_total": 59274240,
-            "cost_cents": null,
-            "tokens_display": "59.3M"
-          },
-          {
-            "date": "2026-11-20",
-            "weekday": "Fri",
-            "requests": 443,
-            "tokens_total": 87119166,
-            "cost_cents": null,
-            "tokens_display": "87.1M"
-          },
-          {
-            "date": "2026-11-21",
-            "weekday": "Sat",
-            "requests": 0,
-            "tokens_total": null,
-            "cost_cents": null,
-            "tokens_display": "—"
-          },
-          {
-            "date": "2026-11-22",
-            "weekday": "Sun",
-            "requests": 0,
-            "tokens_total": null,
-            "cost_cents": null,
-            "tokens_display": "—"
-          }
-        ]
-      }
     }
   ],
   "sources": [
@@ -524,60 +504,6 @@
     "zcode"
   ],
   "daily": [
-    {
-      "date": "2026-11-17",
-      "source": "antigravity",
-      "model": "gemini-4-hydrogen",
-      "requests": 638,
-      "tokens_in": 5273889,
-      "tokens_out": 659955,
-      "cache_read": 119340762
-    },
-    {
-      "date": "2026-11-18",
-      "source": "antigravity",
-      "model": "gemini-4-argon-g",
-      "requests": 147,
-      "tokens_in": 1204065,
-      "tokens_out": 212053,
-      "cache_read": 17466527
-    },
-    {
-      "date": "2026-11-18",
-      "source": "antigravity",
-      "model": "gemini-4-hydrogen",
-      "requests": 198,
-      "tokens_in": 1361711,
-      "tokens_out": 154969,
-      "cache_read": 22751513
-    },
-    {
-      "date": "2026-11-19",
-      "source": "antigravity",
-      "model": "gemini-4-hydrogen",
-      "requests": 458,
-      "tokens_in": 3195949,
-      "tokens_out": 364122,
-      "cache_read": 51528157
-    },
-    {
-      "date": "2026-11-19",
-      "source": "antigravity",
-      "model": "gemini-4-neon",
-      "requests": 46,
-      "tokens_in": 572691,
-      "tokens_out": 46041,
-      "cache_read": 3567280
-    },
-    {
-      "date": "2026-11-20",
-      "source": "antigravity",
-      "model": "gemini-4-hydrogen",
-      "requests": 443,
-      "tokens_in": 4286000,
-      "tokens_out": 469755,
-      "cache_read": 82363411
-    },
     {
       "date": "2026-11-23",
       "source": "antigravity",
@@ -766,20 +692,30 @@
       "tokens_in": 72631,
       "tokens_out": 8446,
       "cache_read": 589635
+    },
+    {
+      "date": "2026-12-14",
+      "source": "deepseek",
+      "model": "deepseek-flash",
+      "requests": 3,
+      "tokens_in": 93,
+      "tokens_out": 46,
+      "cache_read": 0,
+      "cost_cents": 0.0038
     }
   ],
   "year": {
     "year": "2026",
     "start": "2026-01-02",
-    "end": "2026-12-07",
-    "days_active": 267,
-    "requests": 80580,
-    "tokens_in": 1030144403,
-    "tokens_out": 94984824,
+    "end": "2026-12-14",
+    "days_active": 268,
+    "requests": 80583,
+    "tokens_in": 1030144496,
+    "tokens_out": 94984870,
     "cache_write": 239834211,
     "cache_read": 16455141015,
-    "cost_cents": 1103401.3554,
-    "tokens_total": 17820104453,
+    "cost_cents": 1103401.3592,
+    "tokens_total": 17820104592,
     "months": [
       {
         "month": "2026-01",
@@ -893,13 +829,13 @@
       },
       {
         "month": "2026-12",
-        "requests": 1469,
-        "tokens_in": 11367449,
-        "tokens_out": 1462645,
+        "requests": 1472,
+        "tokens_in": 11367542,
+        "tokens_out": 1462691,
         "cache_write": null,
         "cache_read": 191645830,
-        "cost_cents": null,
-        "tokens_total": 204475924
+        "cost_cents": 0.0038,
+        "tokens_total": 204476063
       }
     ],
     "models": [
@@ -1105,13 +1041,13 @@
       },
       {
         "model": "deepseek-flash",
-        "requests": 1771,
-        "tokens_in": 3034264,
-        "tokens_out": 1326175,
+        "requests": 1774,
+        "tokens_in": 3034357,
+        "tokens_out": 1326221,
         "cache_write": null,
         "cache_read": 280923392,
-        "cost_cents": 303.1142,
-        "tokens_total": 285283831
+        "cost_cents": 303.118,
+        "tokens_total": 285283970
       },
       {
         "model": "gpt-5.5",
