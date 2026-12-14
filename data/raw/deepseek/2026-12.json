@@ -20,13 +20,24 @@
         "date": "2026-12-14",
         "source": "deepseek",
         "model": "deepseek-flash",
-        "requests": 60,
-        "tokens_in": 272723,
-        "tokens_out": 106274,
-        "cache_read": 6415744,
-        "cost_cents": 11.4741
+        "requests": 79,
+        "tokens_in": 287336,
+        "tokens_out": 120266,
+        "cache_read": 10483840,
+        "cost_cents": 13.5844
       }
     ],
-    "2026-12-15": []
+    "2026-12-15": [
+      {
+        "date": "2026-12-15",
+        "source": "deepseek",
+        "model": "deepseek-flash",
+        "requests": 252,
+        "tokens_in": 1028733,
+        "tokens_out": 268953,
+        "cache_read": 51204736,
+        "cost_cents": 43.4533
+      }
+    ]
   }
 }
