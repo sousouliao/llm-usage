@@ -20,12 +20,13 @@
         "date": "2026-12-14",
         "source": "deepseek",
         "model": "deepseek-flash",
-        "requests": 3,
-        "tokens_in": 93,
-        "tokens_out": 46,
-        "cache_read": 0,
-        "cost_cents": 0.0038
+        "requests": 60,
+        "tokens_in": 272723,
+        "tokens_out": 106274,
+        "cache_read": 6415744,
+        "cost_cents": 11.4741
       }
-    ]
+    ],
+    "2026-12-15": []
   }
 }
