@@ -15,6 +15,17 @@
     "2026-12-11": [],
     "2026-12-12": [],
     "2026-12-13": [],
-    "2026-12-14": []
+    "2026-12-14": [
+      {
+        "date": "2026-12-14",
+        "source": "deepseek",
+        "model": "deepseek-flash",
+        "requests": 3,
+        "tokens_in": 93,
+        "tokens_out": 46,
+        "cache_read": 0,
+        "cost_cents": 0.0038
+      }
+    ]
   }
 }
