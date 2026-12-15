@@ -44,11 +44,11 @@
         "date": "2026-12-16",
         "source": "deepseek",
         "model": "deepseek-flash",
-        "requests": 8,
-        "tokens_in": 4567,
-        "tokens_out": 3405,
-        "cache_read": 305920,
-        "cost_cents": 0.3376
+        "requests": 180,
+        "tokens_in": 192323,
+        "tokens_out": 129717,
+        "cache_read": 20268800,
+        "cost_cents": 15.5079
       }
     ]
   }
