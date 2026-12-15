@@ -32,11 +32,11 @@
         "date": "2026-12-15",
         "source": "deepseek",
         "model": "deepseek-flash",
-        "requests": 328,
-        "tokens_in": 1573883,
-        "tokens_out": 355432,
-        "cache_read": 67228160,
-        "cost_cents": 60.2802
+        "requests": 367,
+        "tokens_in": 1590982,
+        "tokens_out": 373478,
+        "cache_read": 68203136,
+        "cost_cents": 61.7911
       }
     ]
   }
