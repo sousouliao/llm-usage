@@ -65,6 +65,18 @@
       }
     ],
     "2026-12-19": [],
-    "2026-12-20": []
+    "2026-12-20": [
+      {
+        "date": "2026-12-20",
+        "source": "deepseek",
+        "model": "deepseek-flash",
+        "requests": 9,
+        "tokens_in": 24199,
+        "tokens_out": 6540,
+        "cache_read": 194816,
+        "cost_cents": 0.7535
+      }
+    ],
+    "2026-12-21": []
   }
 }
