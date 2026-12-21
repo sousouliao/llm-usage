@@ -1,9 +1,9 @@
 {
   "schema_version": 4,
   "timezone": "Asia/Shanghai",
-  "latest_date": "2026-12-21",
-  "generated_at": "2026-12-21T00:00:00+08:00",
-  "updated_display": "Updated Dec 21",
+  "latest_date": "2026-12-22",
+  "generated_at": "2026-12-22T00:00:00+08:00",
+  "updated_display": "Updated Dec 22",
   "weeks": [
     {
       "week": "2026-W52",
@@ -15,33 +15,33 @@
         "end": "2026-12-27",
         "range_display": "Dec 21 – Dec 27",
         "basis": "tokens",
-        "requests": 142,
-        "tokens_total": 17784316,
-        "cost_cents": 4.7751,
-        "tokens_display": "17.8M",
+        "requests": 152,
+        "tokens_total": 17955324,
+        "cost_cents": 5.151,
+        "tokens_display": "18.0M",
         "cost_display": "$0.05",
-        "requests_display": "142",
+        "requests_display": "152",
         "breakdown": [
           {
             "kind": "tokens_in",
             "label": "Input",
-            "amount": 737291,
-            "display": "737.3K",
-            "pct": 4.1457371765099085
+            "amount": 756410,
+            "display": "756.4K",
+            "pct": 4.212733783027251
           },
           {
             "kind": "tokens_out",
             "label": "Output",
-            "amount": 158339,
-            "display": "158.3K",
-            "pct": 0.8903294340923767
+            "amount": 159572,
+            "display": "159.6K",
+            "pct": 0.8887169064729771
           },
           {
             "kind": "cache_read",
             "label": "Cache read",
-            "amount": 16888686,
-            "display": "16.9M",
-            "pct": 94.96393338939771
+            "amount": 17039342,
+            "display": "17.0M",
+            "pct": 94.89854931049977
           }
         ],
         "models": [
@@ -53,17 +53,17 @@
             "tokens_display": "12.5M",
             "cost_display": "Subscription",
             "requests_display": "90",
-            "pct": 70.19743126471661
+            "pct": 69.52886508759185
           },
           {
             "label": "deepseek-flash",
-            "requests": 52,
-            "tokens_total": 5300183,
-            "cost_cents": 4.7751,
-            "tokens_display": "5.3M",
+            "requests": 62,
+            "tokens_total": 5471191,
+            "cost_cents": 5.151,
+            "tokens_display": "5.5M",
             "cost_display": "$0.05",
-            "requests_display": "52",
-            "pct": 29.80256873528338
+            "requests_display": "62",
+            "pct": 30.471134912408154
           }
         ],
         "days": [
@@ -78,10 +78,10 @@
           {
             "date": "2026-12-22",
             "weekday": "Tue",
-            "requests": 0,
-            "tokens_total": null,
-            "cost_cents": null,
-            "tokens_display": "—"
+            "requests": 10,
+            "tokens_total": 171008,
+            "cost_cents": 0.3759,
+            "tokens_display": "171.0K"
           },
           {
             "date": "2026-12-23",
@@ -643,20 +643,30 @@
       "tokens_out": 26514,
       "cache_read": 5138688,
       "cost_cents": 4.7751
+    },
+    {
+      "date": "2026-12-22",
+      "source": "deepseek",
+      "model": "deepseek-flash",
+      "requests": 10,
+      "tokens_in": 19119,
+      "tokens_out": 1233,
+      "cache_read": 150656,
+      "cost_cents": 0.3759
     }
   ],
   "year": {
     "year": "2026",
     "start": "2026-01-02",
-    "end": "2026-12-21",
-    "days_active": 273,
-    "requests": 82021,
-    "tokens_in": 1034774868,
-    "tokens_out": 96267528,
+    "end": "2026-12-22",
+    "days_active": 274,
+    "requests": 82031,
+    "tokens_in": 1034793987,
+    "tokens_out": 96268761,
     "cache_write": 239834211,
-    "cache_read": 16631618304,
-    "cost_cents": 1103568.1007,
-    "tokens_total": 18002494911,
+    "cache_read": 16631768960,
+    "cost_cents": 1103568.4766,
+    "tokens_total": 18002665919,
     "months": [
       {
         "month": "2026-01",
@@ -770,13 +780,13 @@
       },
       {
         "month": "2026-12",
-        "requests": 2910,
-        "tokens_in": 15997914,
-        "tokens_out": 2745349,
+        "requests": 2920,
+        "tokens_in": 16017033,
+        "tokens_out": 2746582,
         "cache_write": null,
-        "cache_read": 368123119,
-        "cost_cents": 166.7453,
-        "tokens_total": 386866382
+        "cache_read": 368273775,
+        "cost_cents": 167.1212,
+        "tokens_total": 387037390
       }
     ],
     "models": [
@@ -912,13 +922,13 @@
       },
       {
         "model": "deepseek-flash",
-        "requests": 3126,
-        "tokens_in": 7120252,
-        "tokens_out": 2482252,
+        "requests": 3136,
+        "tokens_in": 7139371,
+        "tokens_out": 2483485,
         "cache_write": null,
-        "cache_read": 445691904,
-        "cost_cents": 469.8595,
-        "tokens_total": 455294408
+        "cache_read": 445842560,
+        "cost_cents": 470.2354,
+        "tokens_total": 455465416
       },
       {
         "model": "claude-opus-4-8-thinking-xhigh",
