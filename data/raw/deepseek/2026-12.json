@@ -89,6 +89,17 @@
         "cost_cents": 4.7751
       }
     ],
-    "2026-12-22": []
+    "2026-12-22": [
+      {
+        "date": "2026-12-22",
+        "source": "deepseek",
+        "model": "deepseek-flash",
+        "requests": 10,
+        "tokens_in": 19119,
+        "tokens_out": 1233,
+        "cache_read": 150656,
+        "cost_cents": 0.3759
+      }
+    ]
   }
 }
