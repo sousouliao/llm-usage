@@ -94,11 +94,11 @@
         "date": "2026-12-22",
         "source": "deepseek",
         "model": "deepseek-flash",
-        "requests": 149,
-        "tokens_in": 1337426,
-        "tokens_out": 71193,
+        "requests": 150,
+        "tokens_in": 1341208,
+        "tokens_out": 71227,
         "cache_read": 17785600,
-        "cost_cents": 27.471
+        "cost_cents": 27.5798
       }
     ]
   }
