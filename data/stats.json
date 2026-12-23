@@ -1,9 +1,9 @@
 {
   "schema_version": 4,
   "timezone": "Asia/Shanghai",
-  "latest_date": "2026-12-22",
-  "generated_at": "2026-12-22T00:00:00+08:00",
-  "updated_display": "Updated Dec 22",
+  "latest_date": "2026-12-23",
+  "generated_at": "2026-12-23T00:00:00+08:00",
+  "updated_display": "Updated Dec 23",
   "weeks": [
     {
       "week": "2026-W52",
@@ -15,45 +15,45 @@
         "end": "2026-12-27",
         "range_display": "Dec 21 – Dec 27",
         "basis": "tokens",
-        "requests": 706,
-        "tokens_total": 92097157,
+        "requests": 781,
+        "tokens_total": 102257052,
         "cost_cents": 41.9378,
-        "tokens_display": "92.1M",
+        "tokens_display": "102.3M",
         "cost_display": "$0.42",
-        "requests_display": "706",
+        "requests_display": "781",
         "breakdown": [
           {
             "kind": "tokens_in",
             "label": "Input",
-            "amount": 6086668,
-            "display": "6.1M",
-            "pct": 6.608964053038033
+            "amount": 6855992,
+            "display": "6.9M",
+            "pct": 6.704664241640762
           },
           {
             "kind": "tokens_out",
             "label": "Output",
-            "amount": 637638,
-            "display": "637.6K",
-            "pct": 0.6923536195585277
+            "amount": 698646,
+            "display": "698.6K",
+            "pct": 0.6832252508120418
           },
           {
             "kind": "cache_read",
             "label": "Cache read",
-            "amount": 85372851,
-            "display": "85.4M",
-            "pct": 92.69868232740343
+            "amount": 94702414,
+            "display": "94.7M",
+            "pct": 92.6121105075472
           }
         ],
         "models": [
           {
             "label": "gemini-4-neon",
-            "requests": 391,
-            "tokens_total": 62808176,
+            "requests": 466,
+            "tokens_total": 72968071,
             "cost_cents": null,
-            "tokens_display": "62.8M",
+            "tokens_display": "73.0M",
             "cost_display": "Subscription",
-            "requests_display": "391",
-            "pct": 68.19773600611796
+            "requests_display": "466",
+            "pct": 71.35749522683287
           },
           {
             "label": "deepseek-flash",
@@ -63,7 +63,7 @@
             "tokens_display": "27.3M",
             "cost_display": "$0.42",
             "requests_display": "279",
-            "pct": 29.59182008191632
+            "pct": 26.651682663411812
           },
           {
             "label": "gemini-4-helium",
@@ -73,7 +73,7 @@
             "tokens_display": "2.0M",
             "cost_display": "Subscription",
             "requests_display": "36",
-            "pct": 2.2104439119657084
+            "pct": 1.9908221097553254
           }
         ],
         "days": [
@@ -96,10 +96,10 @@
           {
             "date": "2026-12-23",
             "weekday": "Wed",
-            "requests": 0,
-            "tokens_total": null,
+            "requests": 75,
+            "tokens_total": 10159895,
             "cost_cents": null,
-            "tokens_display": "—"
+            "tokens_display": "10.2M"
           },
           {
             "date": "2026-12-24",
@@ -681,20 +681,29 @@
       "tokens_out": 116579,
       "cache_read": 20031616,
       "cost_cents": 37.1627
+    },
+    {
+      "date": "2026-12-23",
+      "source": "antigravity",
+      "model": "gemini-4-neon",
+      "requests": 75,
+      "tokens_in": 769324,
+      "tokens_out": 61008,
+      "cache_read": 9329563
     }
   ],
   "year": {
     "year": "2026",
     "start": "2026-01-02",
-    "end": "2026-12-22",
-    "days_active": 274,
-    "requests": 82585,
-    "tokens_in": 1040124245,
-    "tokens_out": 96746827,
+    "end": "2026-12-23",
+    "days_active": 275,
+    "requests": 82660,
+    "tokens_in": 1040893569,
+    "tokens_out": 96807835,
     "cache_write": 239834211,
-    "cache_read": 16700102469,
+    "cache_read": 16709432032,
     "cost_cents": 1103605.2634,
-    "tokens_total": 18076807752,
+    "tokens_total": 18086967647,
     "months": [
       {
         "month": "2026-01",
@@ -808,13 +817,13 @@
       },
       {
         "month": "2026-12",
-        "requests": 3474,
-        "tokens_in": 21347291,
-        "tokens_out": 3224648,
+        "requests": 3549,
+        "tokens_in": 22116615,
+        "tokens_out": 3285656,
         "cache_write": null,
-        "cache_read": 436607284,
+        "cache_read": 445936847,
         "cost_cents": 203.908,
-        "tokens_total": 461179223
+        "tokens_total": 471339118
       }
     ],
     "models": [
@@ -980,13 +989,13 @@
       },
       {
         "model": "gemini-4-neon",
-        "requests": 3106,
-        "tokens_in": 25788036,
-        "tokens_out": 3150931,
+        "requests": 3181,
+        "tokens_in": 26557360,
+        "tokens_out": 3211939,
         "cache_write": null,
-        "cache_read": 378971239,
+        "cache_read": 388300802,
         "cost_cents": null,
-        "tokens_total": 407910206
+        "tokens_total": 418070101
       },
       {
         "model": "composer-2.5-fast",
