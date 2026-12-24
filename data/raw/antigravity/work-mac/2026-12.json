@@ -132,6 +132,16 @@
         "cache_read": 28651048
       }
     ],
-    "2026-12-24": []
+    "2026-12-24": [
+      {
+        "date": "2026-12-24",
+        "source": "antigravity",
+        "model": "gemini-4-neon",
+        "requests": 17,
+        "tokens_in": 125919,
+        "tokens_out": 13131,
+        "cache_read": 794945
+      }
+    ]
   }
 }
