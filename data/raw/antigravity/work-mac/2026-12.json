@@ -170,10 +170,10 @@
         "date": "2026-12-28",
         "source": "antigravity",
         "model": "gemini-4-neon",
-        "requests": 167,
-        "tokens_in": 4081951,
-        "tokens_out": 322881,
-        "cache_read": 42167408
+        "requests": 229,
+        "tokens_in": 4661852,
+        "tokens_out": 388571,
+        "cache_read": 51326758
       }
     ]
   }
