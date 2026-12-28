@@ -117,6 +117,17 @@
       }
     ],
     "2026-12-27": [],
-    "2026-12-28": []
+    "2026-12-28": [
+      {
+        "date": "2026-12-28",
+        "source": "deepseek",
+        "model": "deepseek-flash",
+        "requests": 18,
+        "tokens_in": 48708,
+        "tokens_out": 8497,
+        "cache_read": 493056,
+        "cost_cents": 1.2855
+      }
+    ]
   }
 }
