@@ -161,10 +161,19 @@
         "date": "2026-12-28",
         "source": "antigravity",
         "model": "gemini-4-helium",
-        "requests": 23,
-        "tokens_in": 211916,
-        "tokens_out": 15234,
-        "cache_read": 1089700
+        "requests": 83,
+        "tokens_in": 574163,
+        "tokens_out": 75807,
+        "cache_read": 5497585
+      },
+      {
+        "date": "2026-12-28",
+        "source": "antigravity",
+        "model": "gemini-4-neon",
+        "requests": 21,
+        "tokens_in": 528969,
+        "tokens_out": 83194,
+        "cache_read": 1423749
       }
     ]
   }
