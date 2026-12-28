@@ -15,45 +15,45 @@
         "end": "2027-01-03",
         "range_display": "Dec 28 – Jan 3",
         "basis": "tokens",
-        "requests": 250,
-        "tokens_total": 52719795,
+        "requests": 312,
+        "tokens_total": 62524736,
         "cost_cents": null,
-        "tokens_display": "52.7M",
+        "tokens_display": "62.5M",
         "cost_display": "Subscription",
-        "requests_display": "250",
+        "requests_display": "312",
         "breakdown": [
           {
             "kind": "tokens_in",
             "label": "Input",
-            "amount": 4656114,
-            "display": "4.7M",
-            "pct": 8.831813553144507
+            "amount": 5236015,
+            "display": "5.2M",
+            "pct": 8.374309649224267
           },
           {
             "kind": "tokens_out",
             "label": "Output",
-            "amount": 398688,
-            "display": "398.7K",
-            "pct": 0.7562396629197818
+            "amount": 464378,
+            "display": "464.4K",
+            "pct": 0.7427108528694947
           },
           {
             "kind": "cache_read",
             "label": "Cache read",
-            "amount": 47664993,
-            "display": "47.7M",
-            "pct": 90.41194678393572
+            "amount": 56824343,
+            "display": "56.8M",
+            "pct": 90.88297949790623
           }
         ],
         "models": [
           {
             "label": "gemini-4-neon",
-            "requests": 167,
-            "tokens_total": 46572240,
+            "requests": 229,
+            "tokens_total": 56377181,
             "cost_cents": null,
-            "tokens_display": "46.6M",
+            "tokens_display": "56.4M",
             "cost_display": "Subscription",
-            "requests_display": "167",
-            "pct": 88.3391902415402
+            "requests_display": "229",
+            "pct": 90.16780334746235
           },
           {
             "label": "gemini-4-helium",
@@ -63,17 +63,17 @@
             "tokens_display": "6.1M",
             "cost_display": "Subscription",
             "requests_display": "83",
-            "pct": 11.660809758459797
+            "pct": 9.832196652537645
           }
         ],
         "days": [
           {
             "date": "2026-12-28",
             "weekday": "Mon",
-            "requests": 250,
-            "tokens_total": 52719795,
+            "requests": 312,
+            "tokens_total": 62524736,
             "cost_cents": null,
-            "tokens_display": "52.7M"
+            "tokens_display": "62.5M"
           },
           {
             "date": "2026-12-29",
@@ -650,10 +650,10 @@
       "date": "2026-12-28",
       "source": "antigravity",
       "model": "gemini-4-neon",
-      "requests": 167,
-      "tokens_in": 4081951,
-      "tokens_out": 322881,
-      "cache_read": 42167408
+      "requests": 229,
+      "tokens_in": 4661852,
+      "tokens_out": 388571,
+      "cache_read": 51326758
     }
   ],
   "year": {
@@ -661,13 +661,13 @@
     "start": "2026-01-02",
     "end": "2026-12-28",
     "days_active": 279,
-    "requests": 83687,
-    "tokens_in": 1052212135,
-    "tokens_out": 97981208,
+    "requests": 83749,
+    "tokens_in": 1052792036,
+    "tokens_out": 98046898,
     "cache_write": 239834211,
-    "cache_read": 16883956205,
+    "cache_read": 16893115555,
     "cost_cents": 1103607.9941,
-    "tokens_total": 18273983759,
+    "tokens_total": 18283788700,
     "months": [
       {
         "month": "2026-01",
@@ -781,13 +781,13 @@
       },
       {
         "month": "2026-12",
-        "requests": 4576,
-        "tokens_in": 33435181,
-        "tokens_out": 4459029,
+        "requests": 4638,
+        "tokens_in": 34015082,
+        "tokens_out": 4524719,
         "cache_write": null,
-        "cache_read": 620461020,
+        "cache_read": 629620370,
         "cost_cents": 206.6387,
-        "tokens_total": 658355230
+        "tokens_total": 668160171
       }
     ],
     "models": [
@@ -903,13 +903,13 @@
       },
       {
         "model": "gemini-4-neon",
-        "requests": 3730,
-        "tokens_in": 34635405,
-        "tokens_out": 3978134,
+        "requests": 3792,
+        "tokens_in": 35215306,
+        "tokens_out": 4043824,
         "cache_write": null,
-        "cache_read": 479455015,
+        "cache_read": 488614365,
         "cost_cents": null,
-        "tokens_total": 518068554
+        "tokens_total": 527873495
       },
       {
         "model": "cursor-grok-4.5-high",
