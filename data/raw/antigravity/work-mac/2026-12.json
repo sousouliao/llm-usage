@@ -192,10 +192,10 @@
         "date": "2026-12-30",
         "source": "antigravity",
         "model": "gemini-4-helium",
-        "requests": 106,
-        "tokens_in": 806280,
-        "tokens_out": 129192,
-        "cache_read": 18873767
+        "requests": 127,
+        "tokens_in": 958478,
+        "tokens_out": 148846,
+        "cache_read": 19958472
       },
       {
         "date": "2026-12-30",
