@@ -1,0 +1,18 @@
+{
+  "source": "deepseek",
+  "month": "2027-01",
+  "days": {
+    "2027-01-01": [
+      {
+        "date": "2027-01-01",
+        "source": "deepseek",
+        "model": "deepseek-flash",
+        "requests": 48,
+        "tokens_in": 111447,
+        "tokens_out": 19033,
+        "cache_read": 3987328,
+        "cost_cents": 3.7129
+      }
+    ]
+  }
+}
