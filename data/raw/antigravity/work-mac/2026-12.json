@@ -207,6 +207,16 @@
         "cache_read": 53967248
       }
     ],
-    "2026-12-31": []
+    "2026-12-31": [
+      {
+        "date": "2026-12-31",
+        "source": "antigravity",
+        "model": "gemini-4-helium",
+        "requests": 3,
+        "tokens_in": 33673,
+        "tokens_out": 675,
+        "cache_read": 57143
+      }
+    ]
   }
 }
