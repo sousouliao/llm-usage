@@ -1,9 +1,9 @@
 {
   "schema_version": 4,
   "timezone": "Asia/Shanghai",
-  "latest_date": "2026-12-31",
-  "generated_at": "2026-12-31T00:00:00+08:00",
-  "updated_display": "Updated Dec 31",
+  "latest_date": "2027-01-01",
+  "generated_at": "2027-01-01T00:00:00+08:00",
+  "updated_display": "Updated Jan 1",
   "weeks": [
     {
       "week": "2026-W53",
@@ -15,33 +15,33 @@
         "end": "2027-01-03",
         "range_display": "Dec 28 – Jan 3",
         "basis": "tokens",
-        "requests": 1363,
-        "tokens_total": 238357066,
-        "cost_cents": 1.2855,
-        "tokens_display": "238.4M",
-        "cost_display": "$0.01",
-        "requests_display": "1,363",
+        "requests": 1435,
+        "tokens_total": 243534538,
+        "cost_cents": 7.0738,
+        "tokens_display": "243.5M",
+        "cost_display": "$0.07",
+        "requests_display": "1,435",
         "breakdown": [
           {
             "kind": "tokens_in",
             "label": "Input",
-            "amount": 16204429,
-            "display": "16.2M",
-            "pct": 6.798384151951257
+            "amount": 16360692,
+            "display": "16.4M",
+            "pct": 6.718017138086591
           },
           {
             "kind": "tokens_out",
             "label": "Output",
-            "amount": 1633531,
-            "display": "1.6M",
-            "pct": 0.6853293789075252
+            "amount": 1673748,
+            "display": "1.7M",
+            "pct": 0.6872733591487545
           },
           {
             "kind": "cache_read",
             "label": "Cache read",
-            "amount": 220519106,
-            "display": "220.5M",
-            "pct": 92.51628646914122
+            "amount": 225500098,
+            "display": "225.5M",
+            "pct": 92.59470950276466
           }
         ],
         "models": [
@@ -53,7 +53,7 @@
             "tokens_display": "207.8M",
             "cost_display": "Subscription",
             "requests_display": "1,094",
-            "pct": 87.18464633223837
+            "pct": 85.33112662648286
           },
           {
             "label": "gemini-4-helium",
@@ -63,17 +63,17 @@
             "tokens_display": "30.0M",
             "cost_display": "Subscription",
             "requests_display": "251",
-            "pct": 12.5844979145699
+            "pct": 12.316955223821271
           },
           {
             "label": "deepseek-flash",
-            "requests": 18,
-            "tokens_total": 550261,
-            "cost_cents": 1.2855,
-            "tokens_display": "550.3K",
-            "cost_display": "$0.01",
-            "requests_display": "18",
-            "pct": 0.23085575319172622
+            "requests": 90,
+            "tokens_total": 5727733,
+            "cost_cents": 7.0738,
+            "tokens_display": "5.7M",
+            "cost_display": "$0.07",
+            "requests_display": "90",
+            "pct": 2.351918149695876
           }
         ],
         "days": [
@@ -104,18 +104,18 @@
           {
             "date": "2026-12-31",
             "weekday": "Thu",
-            "requests": 335,
-            "tokens_total": 65691703,
-            "cost_cents": null,
-            "tokens_display": "65.7M"
+            "requests": 359,
+            "tokens_total": 66751367,
+            "cost_cents": 2.0754,
+            "tokens_display": "66.8M"
           },
           {
             "date": "2027-01-01",
             "weekday": "Fri",
-            "requests": 0,
-            "tokens_total": null,
-            "cost_cents": null,
-            "tokens_display": "—"
+            "requests": 48,
+            "tokens_total": 4117808,
+            "cost_cents": 3.7129,
+            "tokens_display": "4.1M"
           },
           {
             "date": "2027-01-02",
@@ -719,1032 +719,62 @@
       "tokens_in": 2769156,
       "tokens_out": 358644,
       "cache_read": 61855381
+    },
+    {
+      "date": "2026-12-31",
+      "source": "deepseek",
+      "model": "deepseek-flash",
+      "requests": 24,
+      "tokens_in": 44816,
+      "tokens_out": 21184,
+      "cache_read": 993664,
+      "cost_cents": 2.0754
+    },
+    {
+      "date": "2027-01-01",
+      "source": "deepseek",
+      "model": "deepseek-flash",
+      "requests": 48,
+      "tokens_in": 111447,
+      "tokens_out": 19033,
+      "cache_read": 3987328,
+      "cost_cents": 3.7129
     }
   ],
   "year": {
-    "year": "2026",
-    "start": "2026-01-02",
-    "end": "2026-12-31",
-    "days_active": 282,
-    "requests": 84800,
-    "tokens_in": 1063760450,
-    "tokens_out": 99216051,
-    "cache_write": 239834211,
-    "cache_read": 17056810318,
-    "cost_cents": 1103609.2796,
-    "tokens_total": 18459621030,
+    "year": "2027",
+    "start": "2027-01-01",
+    "end": "2027-01-01",
+    "days_active": 1,
+    "requests": 48,
+    "tokens_in": 111447,
+    "tokens_out": 19033,
+    "cache_write": null,
+    "cache_read": 3987328,
+    "cost_cents": 3.7129,
+    "tokens_total": 4117808,
     "months": [
       {
-        "month": "2026-01",
-        "requests": 566,
-        "tokens_in": 7146034,
-        "tokens_out": 1824911,
-        "cache_write": 18237176,
-        "cache_read": 206972486,
-        "cost_cents": 9442.1601,
-        "tokens_total": 234180607
-      },
-      {
-        "month": "2026-02",
-        "requests": 370,
-        "tokens_in": 8942499,
-        "tokens_out": 1119005,
-        "cache_write": 6522782,
-        "cache_read": 127246766,
-        "cost_cents": 8641.4636,
-        "tokens_total": 143831052
-      },
-      {
-        "month": "2026-03",
-        "requests": 3510,
-        "tokens_in": 51541242,
-        "tokens_out": 1877570,
-        "cache_write": 0,
-        "cache_read": 346863616,
-        "cost_cents": 23185.8961,
-        "tokens_total": 400282428
-      },
-      {
-        "month": "2026-04",
-        "requests": 6556,
-        "tokens_in": 151923690,
-        "tokens_out": 9780692,
-        "cache_write": 11955604,
-        "cache_read": 1787530576,
-        "cost_cents": 132379.4542,
-        "tokens_total": 1961190562
-      },
-      {
-        "month": "2026-05",
-        "requests": 5548,
-        "tokens_in": 89535011,
-        "tokens_out": 5840442,
-        "cache_write": 12017984,
-        "cache_read": 1112841024,
-        "cost_cents": 96203.5195,
-        "tokens_total": 1220234461
-      },
-      {
-        "month": "2026-06",
-        "requests": 2301,
-        "tokens_in": 63491064,
-        "tokens_out": 7637315,
-        "cache_write": 20133596,
-        "cache_read": 1080067698,
-        "cost_cents": 75121.5728,
-        "tokens_total": 1171329673
-      },
-      {
-        "month": "2026-07",
-        "requests": 12820,
-        "tokens_in": 123796297,
-        "tokens_out": 14763679,
-        "cache_write": 40687166,
-        "cache_read": 2625359897,
-        "cost_cents": 175987.5635,
-        "tokens_total": 2804607039
-      },
-      {
-        "month": "2026-08",
-        "requests": 15134,
-        "tokens_in": 167549270,
-        "tokens_out": 17119766,
-        "cache_write": 40226518,
-        "cache_read": 3068875060,
-        "cost_cents": 242470.2979,
-        "tokens_total": 3293770614
-      },
-      {
-        "month": "2026-09",
-        "requests": 12712,
-        "tokens_in": 181071227,
-        "tokens_out": 16539035,
-        "cache_write": 41834828,
-        "cache_read": 3252140855,
-        "cost_cents": 214406.6536,
-        "tokens_total": 3491585945
-      },
-      {
-        "month": "2026-10",
-        "requests": 15437,
-        "tokens_in": 138263381,
-        "tokens_out": 13123220,
-        "cache_write": 48218557,
-        "cache_read": 2100030584,
-        "cost_cents": 125560.0698,
-        "tokens_total": 2299635742
-      },
-      {
-        "month": "2026-11",
-        "requests": 4157,
-        "tokens_in": 35517239,
-        "tokens_out": 3896544,
+        "month": "2027-01",
+        "requests": 48,
+        "tokens_in": 111447,
+        "tokens_out": 19033,
         "cache_write": null,
-        "cache_read": 555566623,
-        "cost_cents": 2.7043,
-        "tokens_total": 594980406
-      },
-      {
-        "month": "2026-12",
-        "requests": 5689,
-        "tokens_in": 44983496,
-        "tokens_out": 5693872,
-        "cache_write": null,
-        "cache_read": 793315133,
-        "cost_cents": 207.9242,
-        "tokens_total": 843992501
+        "cache_read": 3987328,
+        "cost_cents": 3.7129,
+        "tokens_total": 4117808
       }
     ],
     "models": [
       {
-        "model": "gpt-5.6-sol",
-        "requests": 22319,
-        "tokens_in": 97585323,
-        "tokens_out": 8799040,
-        "cache_write": 9640148,
-        "cache_read": 2621203624,
-        "cost_cents": 162444.3688,
-        "tokens_total": 2737228135
-      },
-      {
-        "model": "cursor-grok-4.6-high",
-        "requests": 1198,
-        "tokens_in": 100454767,
-        "tokens_out": 7351809,
-        "cache_write": 0,
-        "cache_read": 1056369315,
-        "cost_cents": 77054.282,
-        "tokens_total": 1164175891
-      },
-      {
-        "model": "composer-2.5",
-        "requests": 1528,
-        "tokens_in": 66241379,
-        "tokens_out": 6347181,
-        "cache_write": 0,
-        "cache_read": 913344046,
-        "cost_cents": 23322.08,
-        "tokens_total": 985932606
-      },
-      {
-        "model": "gpt-5.5-medium",
-        "requests": 966,
-        "tokens_in": 66639621,
-        "tokens_out": 3385942,
-        "cache_write": 0,
-        "cache_read": 816083316,
-        "cost_cents": 84647.8978,
-        "tokens_total": 886108879
-      },
-      {
-        "model": "claude-opus-5-thinking-high",
-        "requests": 305,
-        "tokens_in": 6421821,
-        "tokens_out": 4872594,
-        "cache_write": 37560284,
-        "cache_read": 816212696,
-        "cost_cents": 75917.6526,
-        "tokens_total": 865067395
-      },
-      {
-        "model": "gpt-5.4",
-        "requests": 6989,
-        "tokens_in": 100114485,
-        "tokens_out": 3963682,
-        "cache_write": 0,
-        "cache_read": 749994112,
-        "cost_cents": 49723.9973,
-        "tokens_total": 854072279
-      },
-      {
-        "model": "gemini-4-neon",
-        "requests": 4657,
-        "tokens_in": 44781129,
-        "tokens_out": 5028361,
-        "cache_write": null,
-        "cache_read": 629497589,
-        "cost_cents": null,
-        "tokens_total": 679307079
-      },
-      {
-        "model": "claude-opus-5-5-medium",
-        "requests": 862,
-        "tokens_in": 25831,
-        "tokens_out": 3127971,
-        "cache_write": 25548453,
-        "cache_read": 631969147,
-        "cost_cents": 31679.8838,
-        "tokens_total": 660671402
-      },
-      {
-        "model": "cursor-grok-4.6-high-fast",
-        "requests": 785,
-        "tokens_in": 38766013,
-        "tokens_out": 3489062,
-        "cache_write": 0,
-        "cache_read": 569327040,
-        "cost_cents": 76197.2671,
-        "tokens_total": 611582115
-      },
-      {
-        "model": "claude-opus-5-thinking-medium",
-        "requests": 260,
-        "tokens_in": 2825411,
-        "tokens_out": 3203826,
-        "cache_write": 30722967,
-        "cache_read": 563597288,
-        "cost_cents": 55212.2493,
-        "tokens_total": 600349492
-      },
-      {
-        "model": "gemini-3.8-flash",
-        "requests": 3385,
-        "tokens_in": 68299903,
-        "tokens_out": 2304868,
-        "cache_write": 0,
-        "cache_read": 510384385,
-        "cost_cents": 9780.03,
-        "tokens_total": 580989156
-      },
-      {
-        "model": "gpt-5.4-medium",
-        "requests": 676,
-        "tokens_in": 51994423,
-        "tokens_out": 2888646,
-        "cache_write": 0,
-        "cache_read": 514747648,
-        "cost_cents": 32284.8417,
-        "tokens_total": 569630717
-      },
-      {
-        "model": "cursor-grok-4.5-high",
-        "requests": 868,
-        "tokens_in": 40935742,
-        "tokens_out": 3737723,
-        "cache_write": 0,
-        "cache_read": 445356480,
-        "cost_cents": 32503.6971,
-        "tokens_total": 490029945
-      },
-      {
         "model": "deepseek-flash",
-        "requests": 3417,
-        "tokens_in": 9022821,
-        "tokens_out": 2634436,
-        "cache_write": null,
-        "cache_read": 468174720,
-        "cost_cents": 511.0384,
-        "tokens_total": 479831977
-      },
-      {
-        "model": "default",
-        "requests": 1048,
-        "tokens_in": 26797091,
-        "tokens_out": 3264458,
-        "cache_write": 21016876,
-        "cache_read": 411768172,
-        "cost_cents": 18117.191,
-        "tokens_total": 462846597
-      },
-      {
-        "model": "claude-opus-4-8-thinking-xhigh",
-        "requests": 268,
-        "tokens_in": 2844925,
-        "tokens_out": 3954740,
-        "cache_write": 30205721,
-        "cache_read": 417547312,
-        "cost_cents": 49336.0862,
-        "tokens_total": 454552698
-      },
-      {
-        "model": "gemini-4-hydrogen",
-        "requests": 2558,
-        "tokens_in": 22932431,
-        "tokens_out": 2362561,
-        "cache_write": null,
-        "cache_read": 398176331,
-        "cost_cents": null,
-        "tokens_total": 423471323
-      },
-      {
-        "model": "composer-2.5-fast",
-        "requests": 523,
-        "tokens_in": 30857847,
-        "tokens_out": 2597964,
-        "cache_write": 0,
-        "cache_read": 334079609,
-        "cost_cents": 29422.7259,
-        "tokens_total": 367535420
-      },
-      {
-        "model": "gemini-4-argon-medium",
-        "requests": 1532,
-        "tokens_in": 48168094,
-        "tokens_out": 1315454,
-        "cache_write": 0,
-        "cache_read": 293163062,
-        "cost_cents": 13864.0347,
-        "tokens_total": 342646610
-      },
-      {
-        "model": "grok-bot-default",
-        "requests": 4432,
-        "tokens_in": 33159598,
-        "tokens_out": 2127240,
-        "cache_write": 9886649,
-        "cache_read": 291925719,
-        "cost_cents": 30612.7384,
-        "tokens_total": 337099206
-      },
-      {
-        "model": "claude-opus-4-7-thinking-medium",
-        "requests": 227,
-        "tokens_in": 2964,
-        "tokens_out": 1562168,
-        "cache_write": 16354418,
-        "cache_read": 313107713,
-        "cost_cents": 29783.7988,
-        "tokens_total": 331027263
-      },
-      {
-        "model": "gpt-5.5",
-        "requests": 2794,
-        "tokens_in": 20257052,
-        "tokens_out": 1287848,
-        "cache_write": 0,
-        "cache_read": 253932288,
-        "cost_cents": 26688.6844,
-        "tokens_total": 275477188
-      },
-      {
-        "model": "grok-4.7-high",
-        "requests": 1048,
-        "tokens_in": 26192618,
-        "tokens_out": 1049237,
-        "cache_write": 0,
-        "cache_read": 239672832,
-        "cost_cents": 20710.8482,
-        "tokens_total": 266914687
-      },
-      {
-        "model": "claude-sonnet-5-thinking-high",
-        "requests": 106,
-        "tokens_in": 1715017,
-        "tokens_out": 1381374,
-        "cache_write": 12335098,
-        "cache_read": 242334730,
-        "cost_cents": 13891.9743,
-        "tokens_total": 257766219
-      },
-      {
-        "model": "codex-auto-review",
-        "requests": 4327,
-        "tokens_in": 35534522,
-        "tokens_out": 488453,
-        "cache_write": 0,
-        "cache_read": 200460800,
-        "cost_cents": 23209.1467,
-        "tokens_total": 236483775
-      },
-      {
-        "model": "grok-4.7-high-fast",
-        "requests": 202,
-        "tokens_in": 10225092,
-        "tokens_out": 2054466,
-        "cache_write": 0,
-        "cache_read": 216107520,
-        "cost_cents": 28165.5361,
-        "tokens_total": 228387078
-      },
-      {
-        "model": "gpt-6.1-sol",
-        "requests": 1517,
-        "tokens_in": 5986248,
-        "tokens_out": 739380,
-        "cache_write": 0,
-        "cache_read": 216535168,
-        "cost_cents": 4101.9813,
-        "tokens_total": 223260796
-      },
-      {
-        "model": "claude-opus-4-7-thinking-high",
-        "requests": 65,
-        "tokens_in": 1109,
-        "tokens_out": 748679,
-        "cache_write": 5494849,
-        "cache_read": 183420441,
-        "cost_cents": 14477.5546,
-        "tokens_total": 189665078
-      },
-      {
-        "model": "claude-sonnet-5-5-high",
-        "requests": 1156,
-        "tokens_in": 25252,
-        "tokens_out": 1163224,
-        "cache_write": 12252755,
-        "cache_read": 165702877,
-        "cost_cents": 5888.4918,
-        "tokens_total": 179144108
-      },
-      {
-        "model": "deepseek-v4-flash",
-        "requests": 3498,
-        "tokens_in": 12511374,
-        "tokens_out": 1956818,
-        "cache_write": null,
-        "cache_read": 131948928,
-        "cost_cents": 271.2096,
-        "tokens_total": 146417120
-      },
-      {
-        "model": "gpt-6-sol",
-        "requests": 1170,
-        "tokens_in": 3424065,
-        "tokens_out": 466998,
-        "cache_write": 0,
-        "cache_read": 134765184,
-        "cost_cents": 3847.1147,
-        "tokens_total": 138656247
-      },
-      {
-        "model": "gpt-5.5-high",
-        "requests": 126,
-        "tokens_in": 8899059,
-        "tokens_out": 453108,
-        "cache_write": 0,
-        "cache_read": 113848320,
-        "cost_cents": 10999.9308,
-        "tokens_total": 123200487
-      },
-      {
-        "model": "glm-5.3",
-        "requests": 764,
-        "tokens_in": 3859969,
-        "tokens_out": 520427,
-        "cache_write": 0,
-        "cache_read": 117520384,
-        "cost_cents": 3824.9135,
-        "tokens_total": 121900780
-      },
-      {
-        "model": "gemini-4-helium",
-        "requests": 636,
-        "tokens_in": 4680019,
-        "tokens_out": 564431,
-        "cache_write": null,
-        "cache_read": 105623184,
-        "cost_cents": null,
-        "tokens_total": 110867634
-      },
-      {
-        "model": "claude-opus-4-8-thinking-high",
-        "requests": 63,
-        "tokens_in": 517746,
-        "tokens_out": 605243,
-        "cache_write": 5777294,
-        "cache_read": 102907928,
-        "cost_cents": 10122.6178,
-        "tokens_total": 109808211
-      },
-      {
-        "model": "deepseek-v4-pro",
-        "requests": 1708,
-        "tokens_in": 7058092,
-        "tokens_out": 731294,
-        "cache_write": null,
-        "cache_read": 96329728,
-        "cost_cents": 389.7301,
-        "tokens_total": 104119114
-      },
-      {
-        "model": "claude-4.6-opus-high-thinking",
-        "requests": 120,
-        "tokens_in": 368320,
-        "tokens_out": 917383,
-        "cache_write": 7717157,
-        "cache_read": 74863215,
-        "cost_cents": 10391.1008,
-        "tokens_total": 83866075
-      },
-      {
-        "model": "gpt-5.3-codex",
-        "requests": 842,
-        "tokens_in": 8281915,
-        "tokens_out": 297348,
-        "cache_write": 0,
-        "cache_read": 71530880,
-        "cost_cents": 3117.4127,
-        "tokens_total": 80110143
-      },
-      {
-        "model": "gpt-5.4-high",
-        "requests": 75,
-        "tokens_in": 7180409,
-        "tokens_out": 430548,
-        "cache_write": 0,
-        "cache_read": 65687552,
-        "cost_cents": 3655.985,
-        "tokens_total": 73298509
-      },
-      {
-        "model": "gemini-4-argon-high",
-        "requests": 265,
-        "tokens_in": 6126310,
-        "tokens_out": 183415,
-        "cache_write": 0,
-        "cache_read": 45643228,
-        "cost_cents": 1865.1092,
-        "tokens_total": 51952953
-      },
-      {
-        "model": "grok-4.5-xhigh",
-        "requests": 66,
-        "tokens_in": 2773020,
-        "tokens_out": 311353,
-        "cache_write": 0,
-        "cache_read": 47983360,
-        "cost_cents": 3134.8924,
-        "tokens_total": 51067733
-      },
-      {
-        "model": "grok-bot-automation",
-        "requests": 2311,
-        "tokens_in": 5924580,
-        "tokens_out": 847180,
-        "cache_write": 2713395,
-        "cache_read": 40669281,
-        "cost_cents": 4348.3205,
-        "tokens_total": 50154436
-      },
-      {
-        "model": "gpt-6-astra",
-        "requests": 437,
-        "tokens_in": 1750483,
-        "tokens_out": 123873,
-        "cache_write": 0,
-        "cache_read": 48192128,
-        "cost_cents": 7189.0608,
-        "tokens_total": 50066484
-      },
-      {
-        "model": "composer-2-fast",
-        "requests": 137,
-        "tokens_in": 9117149,
-        "tokens_out": 719460,
-        "cache_write": 0,
-        "cache_read": 34859136,
-        "cost_cents": 2396.0382,
-        "tokens_total": 44695745
-      },
-      {
-        "model": "gpt-5.6-sol-high",
-        "requests": 22,
-        "tokens_in": 60028,
-        "tokens_out": 84824,
-        "cache_write": 1321949,
-        "cache_read": 30248775,
-        "cost_cents": 2623.1428,
-        "tokens_total": 31715576
-      },
-      {
-        "model": "grok-4.7-medium",
-        "requests": 166,
-        "tokens_in": 1304882,
-        "tokens_out": 94826,
-        "cache_write": 0,
-        "cache_read": 30120448,
-        "cost_cents": 1823.8944,
-        "tokens_total": 31520156
-      },
-      {
-        "model": "claude-opus-5-5-high",
-        "requests": 163,
-        "tokens_in": 4988,
-        "tokens_out": 194502,
-        "cache_write": 1864529,
-        "cache_read": 29070631,
-        "cost_cents": 1904.6763,
-        "tokens_total": 31134650
-      },
-      {
-        "model": "kimi-k3-max",
-        "requests": 52,
-        "tokens_in": 2365470,
-        "tokens_out": 188285,
-        "cache_write": 0,
-        "cache_read": 25301752,
-        "cost_cents": 1751.1211,
-        "tokens_total": 27855507
-      },
-      {
-        "model": "gemini-3.8-flash-n",
-        "requests": 292,
-        "tokens_in": 1864269,
-        "tokens_out": 165241,
-        "cache_write": null,
-        "cache_read": 24148882,
-        "cost_cents": null,
-        "tokens_total": 26178392
-      },
-      {
-        "model": "grok-bot-cua",
-        "requests": 697,
-        "tokens_in": 2420247,
-        "tokens_out": 314120,
-        "cache_write": 133484,
-        "cache_read": 22868427,
-        "cost_cents": 101.5925,
-        "tokens_total": 25736278
-      },
-      {
-        "model": "gemini-4-argon-g",
-        "requests": 147,
-        "tokens_in": 1204065,
-        "tokens_out": 212053,
-        "cache_write": null,
-        "cache_read": 17466527,
-        "cost_cents": null,
-        "tokens_total": 18882645
-      },
-      {
-        "model": "cursor/claude-opus-5-5@300k",
-        "requests": 147,
-        "tokens_in": 1219033,
-        "tokens_out": 112356,
-        "cache_write": 1218697,
-        "cache_read": 15567019,
-        "cost_cents": null,
-        "tokens_total": 18117105
-      },
-      {
-        "model": "Claude Opus 5 (Auto Balanced)",
-        "requests": 10,
-        "tokens_in": 145224,
-        "tokens_out": 78512,
-        "cache_write": 1137958,
-        "cache_read": 15060579,
-        "cost_cents": 1657.0722,
-        "tokens_total": 16422273
-      },
-      {
-        "model": "composer-2",
-        "requests": 70,
-        "tokens_in": 1557869,
-        "tokens_out": 336203,
-        "cache_write": 0,
-        "cache_read": 14527488,
-        "cost_cents": 654.7418,
-        "tokens_total": 16421560
-      },
-      {
-        "model": "cursor/grok-4.7@256k",
-        "requests": 155,
-        "tokens_in": 1789478,
-        "tokens_out": 41180,
-        "cache_write": 0,
-        "cache_read": 11385984,
-        "cost_cents": null,
-        "tokens_total": 13216642
-      },
-      {
-        "model": "claude-sonnet-5-5-medium",
-        "requests": 53,
-        "tokens_in": 212,
-        "tokens_out": 81878,
-        "cache_write": 1403414,
-        "cache_read": 11299135,
-        "cost_cents": 545.7653,
-        "tokens_total": 12784639
-      },
-      {
-        "model": "kimi-k3-high",
-        "requests": 11,
-        "tokens_in": 882700,
-        "tokens_out": 47742,
-        "cache_write": 0,
-        "cache_read": 9336498,
-        "cost_cents": 564.7992,
-        "tokens_total": 10266940
-      },
-      {
-        "model": "grok-4.7-high (Auto Balanced)",
-        "requests": 21,
-        "tokens_in": 1732139,
-        "tokens_out": 189933,
-        "cache_write": 0,
-        "cache_read": 6958848,
-        "cost_cents": 808.33,
-        "tokens_total": 8880920
-      },
-      {
-        "model": "cursor/grok-4.7@500k",
-        "requests": 105,
-        "tokens_in": 735314,
-        "tokens_out": 45713,
-        "cache_write": 0,
-        "cache_read": 7927680,
-        "cost_cents": null,
-        "tokens_total": 8708707
-      },
-      {
-        "model": "Grok 4.5 (Auto Balanced)",
-        "requests": 14,
-        "tokens_in": 1578610,
-        "tokens_out": 54329,
-        "cache_write": 0,
-        "cache_read": 6868736,
-        "cost_cents": 686.3277,
-        "tokens_total": 8501675
-      },
-      {
-        "model": "gemini-3.5-flash",
-        "requests": 8,
-        "tokens_in": 1174016,
-        "tokens_out": 118485,
-        "cache_write": 0,
-        "cache_read": 7092888,
-        "cost_cents": 389.1322,
-        "tokens_total": 8385389
-      },
-      {
-        "model": "claude-haiku-5-5-thinking-high",
-        "requests": 23,
-        "tokens_in": 152,
-        "tokens_out": 75054,
-        "cache_write": 672784,
-        "cache_read": 6353825,
-        "cost_cents": 73.2278,
-        "tokens_total": 7101815
-      },
-      {
-        "model": "workbuddy/deepseek-v4.1-flash",
-        "requests": 40,
-        "tokens_in": 160163,
-        "tokens_out": 12022,
-        "cache_write": 0,
-        "cache_read": 5669120,
-        "cost_cents": null,
-        "tokens_total": 5841305
-      },
-      {
-        "model": "claude-4.6-opus-medium-thinking",
-        "requests": 9,
-        "tokens_in": 94,
-        "tokens_out": 46065,
-        "cache_write": 507675,
-        "cache_read": 5023500,
-        "cost_cents": 683.6813,
-        "tokens_total": 5577334
-      },
-      {
-        "model": "claude-4.6-sonnet-medium-thinking",
-        "requests": 2,
-        "tokens_in": 63,
-        "tokens_out": 59463,
-        "cache_write": 240135,
-        "cache_read": 4845064,
-        "cost_cents": 324.6159,
-        "tokens_total": 5144725
-      },
-      {
-        "model": "claude-opus-4-8-thinking-medium",
-        "requests": 4,
-        "tokens_in": 60,
-        "tokens_out": 28382,
-        "cache_write": 339952,
-        "cache_read": 4103710,
-        "cost_cents": 488.6405,
-        "tokens_total": 4472104
-      },
-      {
-        "model": "cursor-grok-4.5-high-fast",
-        "requests": 22,
-        "tokens_in": 482735,
-        "tokens_out": 55756,
-        "cache_write": 0,
-        "cache_read": 3725376,
-        "cost_cents": 665.9924,
-        "tokens_total": 4263867
-      },
-      {
-        "model": "claude-4.5-sonnet-thinking",
-        "requests": 20,
-        "tokens_in": 788,
-        "tokens_out": 19952,
-        "cache_write": 1631600,
-        "cache_read": 2574306,
-        "cost_cents": 719.2436,
-        "tokens_total": 4226646
-      },
-      {
-        "model": "gpt-5.6-luna",
         "requests": 48,
-        "tokens_in": 288020,
-        "tokens_out": 18789,
-        "cache_write": 0,
-        "cache_read": 2887296,
-        "cost_cents": 13.7897,
-        "tokens_total": 3194105
-      },
-      {
-        "model": "GPT-5.6 Sol (Auto Balanced)",
-        "requests": 5,
-        "tokens_in": 4038,
-        "tokens_out": 4651,
-        "cache_write": 414866,
-        "cache_read": 2322891,
-        "cost_cents": 391.4078,
-        "tokens_total": 2746446
-      },
-      {
-        "model": "gpt-5.6-terra-high",
-        "requests": 6,
-        "tokens_in": 102,
-        "tokens_out": 15400,
-        "cache_write": 256048,
-        "cache_read": 2181518,
-        "cost_cents": 157.6785,
-        "tokens_total": 2453068
-      },
-      {
-        "model": "gpt-6-luna",
-        "requests": 15,
-        "tokens_in": 275763,
-        "tokens_out": 4274,
-        "cache_write": 0,
-        "cache_read": 1983616,
-        "cost_cents": 4.955,
-        "tokens_total": 2263653
-      },
-      {
-        "model": "claude-4.6-opus-max-thinking",
-        "requests": 6,
-        "tokens_in": 58,
-        "tokens_out": 23346,
-        "cache_write": 179375,
-        "cache_read": 1900206,
-        "cost_cents": 265.5136,
-        "tokens_total": 2102985
-      },
-      {
-        "model": "composer-1.5",
-        "requests": 2,
-        "tokens_in": 0,
-        "tokens_out": 6074,
-        "cache_write": 364026,
-        "cache_read": 1553120,
-        "cost_cents": 77.6602,
-        "tokens_total": 1923220
-      },
-      {
-        "model": "claude-4.5-sonnet",
-        "requests": 12,
-        "tokens_in": 240,
-        "tokens_out": 8471,
-        "cache_write": 327396,
-        "cache_read": 1398806,
-        "cost_cents": 177.5162,
-        "tokens_total": 1734913
-      },
-      {
-        "model": "claude-4.5-opus-high-thinking",
-        "requests": 6,
-        "tokens_in": 208,
-        "tokens_out": 16390,
-        "cache_write": 359922,
-        "cache_read": 988414,
-        "cost_cents": 315.4509,
-        "tokens_total": 1364934
-      },
-      {
-        "model": "gpt-5.4-mini",
-        "requests": 26,
-        "tokens_in": 244388,
-        "tokens_out": 29611,
-        "cache_write": 0,
-        "cache_read": 987904,
-        "cost_cents": 39.0633,
-        "tokens_total": 1261903
-      },
-      {
-        "model": "gpt-5.6-terra",
-        "requests": 32,
-        "tokens_in": 60373,
-        "tokens_out": 6390,
-        "cache_write": 0,
-        "cache_read": 1016832,
-        "cost_cents": 40.0792,
-        "tokens_total": 1083595
-      },
-      {
-        "model": "grok-4.5-fast-xhigh",
-        "requests": 3,
-        "tokens_in": 177501,
-        "tokens_out": 6191,
-        "cache_write": 0,
-        "cache_read": 891776,
-        "cost_cents": 165.9377,
-        "tokens_total": 1075468
-      },
-      {
-        "model": "grok-4.7-low",
-        "requests": 21,
-        "tokens_in": 158624,
-        "tokens_out": 8929,
-        "cache_write": 0,
-        "cache_read": 839936,
-        "cost_cents": 79.079,
-        "tokens_total": 1007489
-      },
-      {
-        "model": "Claude Opus 4.8 (Auto Balanced)",
-        "requests": 1,
-        "tokens_in": 14,
-        "tokens_out": 1596,
-        "cache_write": 143298,
-        "cache_read": 851389,
-        "cost_cents": 136.1277,
-        "tokens_total": 996297
-      },
-      {
-        "model": "glm-5.2-high",
-        "requests": 2,
-        "tokens_in": 151730,
-        "tokens_out": 6706,
-        "cache_write": 0,
-        "cache_read": 810303,
-        "cost_cents": 44.8873,
-        "tokens_total": 968739
-      },
-      {
-        "model": "gpt-reserve",
-        "requests": 16,
-        "tokens_in": 260601,
-        "tokens_out": 3967,
-        "cache_write": 0,
-        "cache_read": 582656,
-        "cost_cents": null,
-        "tokens_total": 847224
-      },
-      {
-        "model": "grok-bot-knowledge-work",
-        "requests": 36,
-        "tokens_in": 32255,
-        "tokens_out": 8907,
-        "cache_write": 0,
-        "cache_read": 759744,
-        "cost_cents": 49.7824,
-        "tokens_total": 800906
-      },
-      {
-        "model": "gemini-4-hydrogen-tiered-high",
-        "requests": 26,
-        "tokens_in": 116945,
-        "tokens_out": 22045,
+        "tokens_in": 111447,
+        "tokens_out": 19033,
         "cache_write": null,
-        "cache_read": 522683,
-        "cost_cents": null,
-        "tokens_total": 661673
-      },
-      {
-        "model": "claude-opus-5-low",
-        "requests": 23,
-        "tokens_in": 44,
-        "tokens_out": 3395,
-        "cache_write": 91039,
-        "cache_read": 179214,
-        "cost_cents": 74.3696,
-        "tokens_total": 273692
-      },
-      {
-        "model": "gpt-5.2-codex",
-        "requests": 5,
-        "tokens_in": 23359,
-        "tokens_out": 605,
-        "cache_write": 0,
-        "cache_read": 38400,
-        "cost_cents": 5.6068,
-        "tokens_total": 62364
-      },
-      {
-        "model": "claude-haiku-5-5-thinking-low",
-        "requests": 13,
-        "tokens_in": 2529,
-        "tokens_out": 853,
-        "cache_write": 0,
-        "cache_read": 0,
-        "cost_cents": 0.0679,
-        "tokens_total": 3382
-      },
-      {
-        "model": "Grok 4.5 (Auto)",
-        "requests": 7,
-        "tokens_in": 20,
-        "tokens_out": 1319,
-        "cache_write": 0,
-        "cache_read": 0,
-        "cost_cents": 0.7954,
-        "tokens_total": 1339
+        "cache_read": 3987328,
+        "cost_cents": 3.7129,
+        "tokens_total": 4117808
       }
     ]
   }
