@@ -7,11 +7,11 @@
         "date": "2027-01-01",
         "source": "deepseek",
         "model": "deepseek-flash",
-        "requests": 48,
-        "tokens_in": 111447,
-        "tokens_out": 19033,
-        "cache_read": 3987328,
-        "cost_cents": 3.7129
+        "requests": 66,
+        "tokens_in": 135805,
+        "tokens_out": 25202,
+        "cache_read": 4505728,
+        "cost_cents": 4.5379
       }
     ]
   }
