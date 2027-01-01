@@ -15,33 +15,33 @@
         "end": "2027-01-03",
         "range_display": "Dec 28 – Jan 3",
         "basis": "tokens",
-        "requests": 1453,
-        "tokens_total": 244083465,
-        "cost_cents": 7.8988,
-        "tokens_display": "244.1M",
-        "cost_display": "$0.08",
-        "requests_display": "1,453",
+        "requests": 1478,
+        "tokens_total": 244855315,
+        "cost_cents": 9.5122,
+        "tokens_display": "244.9M",
+        "cost_display": "$0.10",
+        "requests_display": "1,478",
         "breakdown": [
           {
             "kind": "tokens_in",
             "label": "Input",
-            "amount": 16385050,
+            "amount": 16410073,
             "display": "16.4M",
-            "pct": 6.712888150780717
+            "pct": 6.701946821125773
           },
           {
             "kind": "tokens_out",
             "label": "Output",
-            "amount": 1679917,
+            "amount": 1699064,
             "display": "1.7M",
-            "pct": 0.6882551425595339
+            "pct": 0.6939052966851057
           },
           {
             "kind": "cache_read",
             "label": "Cache read",
-            "amount": 226018498,
-            "display": "226.0M",
-            "pct": 92.59885670665975
+            "amount": 226746178,
+            "display": "226.7M",
+            "pct": 92.60414788218912
           }
         ],
         "models": [
@@ -53,7 +53,7 @@
             "tokens_display": "207.8M",
             "cost_display": "Subscription",
             "requests_display": "1,094",
-            "pct": 85.13922276545853
+            "pct": 84.87084096990094
           },
           {
             "label": "gemini-4-helium",
@@ -63,17 +63,17 @@
             "tokens_display": "30.0M",
             "cost_display": "Subscription",
             "requests_display": "251",
-            "pct": 12.289255234884509
+            "pct": 12.250516187488108
           },
           {
             "label": "deepseek-flash",
-            "requests": 108,
-            "tokens_total": 6276660,
-            "cost_cents": 7.8988,
-            "tokens_display": "6.3M",
-            "cost_display": "$0.08",
-            "requests_display": "108",
-            "pct": 2.5715219996569614
+            "requests": 133,
+            "tokens_total": 7048510,
+            "cost_cents": 9.5122,
+            "tokens_display": "7.0M",
+            "cost_display": "$0.10",
+            "requests_display": "133",
+            "pct": 2.878642842610952
           }
         ],
         "days": [
@@ -112,10 +112,10 @@
           {
             "date": "2027-01-01",
             "weekday": "Fri",
-            "requests": 66,
-            "tokens_total": 4666735,
-            "cost_cents": 4.5379,
-            "tokens_display": "4.7M"
+            "requests": 91,
+            "tokens_total": 5438585,
+            "cost_cents": 6.1513,
+            "tokens_display": "5.4M"
           },
           {
             "date": "2027-01-02",
@@ -734,11 +734,11 @@
       "date": "2027-01-01",
       "source": "deepseek",
       "model": "deepseek-flash",
-      "requests": 66,
-      "tokens_in": 135805,
-      "tokens_out": 25202,
-      "cache_read": 4505728,
-      "cost_cents": 4.5379
+      "requests": 91,
+      "tokens_in": 160828,
+      "tokens_out": 44349,
+      "cache_read": 5233408,
+      "cost_cents": 6.1513
     }
   ],
   "year": {
@@ -746,35 +746,35 @@
     "start": "2027-01-01",
     "end": "2027-01-01",
     "days_active": 1,
-    "requests": 66,
-    "tokens_in": 135805,
-    "tokens_out": 25202,
+    "requests": 91,
+    "tokens_in": 160828,
+    "tokens_out": 44349,
     "cache_write": null,
-    "cache_read": 4505728,
-    "cost_cents": 4.5379,
-    "tokens_total": 4666735,
+    "cache_read": 5233408,
+    "cost_cents": 6.1513,
+    "tokens_total": 5438585,
     "months": [
       {
         "month": "2027-01",
-        "requests": 66,
-        "tokens_in": 135805,
-        "tokens_out": 25202,
+        "requests": 91,
+        "tokens_in": 160828,
+        "tokens_out": 44349,
         "cache_write": null,
-        "cache_read": 4505728,
-        "cost_cents": 4.5379,
-        "tokens_total": 4666735
+        "cache_read": 5233408,
+        "cost_cents": 6.1513,
+        "tokens_total": 5438585
       }
     ],
     "models": [
       {
         "model": "deepseek-flash",
-        "requests": 66,
-        "tokens_in": 135805,
-        "tokens_out": 25202,
+        "requests": 91,
+        "tokens_in": 160828,
+        "tokens_out": 44349,
         "cache_write": null,
-        "cache_read": 4505728,
-        "cost_cents": 4.5379,
-        "tokens_total": 4666735
+        "cache_read": 5233408,
+        "cost_cents": 6.1513,
+        "tokens_total": 5438585
       }
     ]
   }
